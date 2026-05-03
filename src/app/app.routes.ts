@@ -9,7 +9,7 @@ export const routes: Routes = [
     // 2. Dashboard route
     { path: 'dashboard', component: Dashboard },
 
-    { path: 'product/:id', component: ProductDetail },
+    { path: 'product/:slug', component: ProductDetail },
 
     // 3. Wildcard route (Optional): Agar user galat URL type kare toh dashboard dikhao
     { path: '**', redirectTo: 'dashboard' }

@@ -33,8 +33,9 @@ export class ProductCard {
   // Output: Parent ko event bhejne ke liye
   @Output() actionTriggered = new EventEmitter<string>();
 
-  onAction() {
-    this.router.navigate(['/product', this.productData.id]);
+  onAction(product: Product) {
+    const slug = this.mandiService.getSlug(product.name);
+    this.router.navigate(['/product', slug])
   }
 
   // Sahi Logic: Ye automatically update hoga jab service ka signal badlega

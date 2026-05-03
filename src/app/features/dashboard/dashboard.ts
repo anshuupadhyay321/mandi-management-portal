@@ -26,8 +26,6 @@ export class Dashboard implements OnInit {
     unit: 'kg'
   };
 
-
-
   ngOnInit(): void {
     this.loadProducts();
 

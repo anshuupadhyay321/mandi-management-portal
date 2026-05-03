@@ -21,9 +21,13 @@ export class ProductDetail implements OnInit {
 
   ngOnInit() {
     // URL se ID nikalna (e.g., /product/1)
-    const id = Number(this.route.snapshot.paramMap.get('id'));
+    const slug = this.route.snapshot.paramMap.get('slug');
     const allProducts = this.mandiService.getProducts()();
-    this.product.set(allProducts.find(p => p.id === id));
+    this.product.set(
+      allProducts.find(p =>
+        this.mandiService.getSlug(p.name) === slug
+      )
+    );
   }
   goBack() {
     this.location.back();

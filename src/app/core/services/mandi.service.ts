@@ -63,4 +63,11 @@ export class MandiService {
       localStorage.setItem('mandi_favs', JSON.stringify(current));
     }
   }
+
+  getSlug(name: string): string {
+    return name
+      .toLowerCase()
+      .replace(/\s+/g, '-')
+      .replace(/[()]/g, '');
+  }
 }
