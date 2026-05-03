@@ -1,0 +1,26 @@
+<!-- [ngClass] mein isFavorite ke aage () lagayein -->
+<div class="card shadow-sm h-100" [ngClass]="{'border-danger border-2': isFavorite()}">
+
+    <div class="card-header bg-transparent border-0 text-end">
+        <ng-content select="[badge]"></ng-content>
+    </div>
+
+    <div class="card-body">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+            <h5 class="card-title text-success mb-0">{{ productData.name }}</h5>
+
+            <button class="btn btn-link p-0 text-danger" (click)="onFavoriteClick()">
+                <!-- Heart icon bilkul sahi hai -->
+                <i class="bi" [class.bi-heart-fill]="isFavorite()" [class.bi-heart]="!isFavorite()"
+                    [@heartAnimation]="isFavorite()">
+                </i>
+            </button>
+        </div>
+
+        <p class="card-text text-muted mb-3">Price: ₹{{ productData.price }} / {{ productData.unit }}</p>
+
+        <button class="btn btn-outline-success btn-sm w-100" (click)="onAction()">
+            View Details
+        </button>
+    </div>
+</div>

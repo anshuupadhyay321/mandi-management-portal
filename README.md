@@ -1,59 +1,24 @@
-# EcommerceAnalytics
+🌾 Smart Agri-Business Management Portal
+A modern, real-time web application built with Angular 21 to track and manage Mandi (Market) rates, specifically designed for the Buxar, Bihar region. This portal helps farmers and traders monitor daily crop prices and manage their inventory efficiently.
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.6.
+🚀 Key Features
+Real-time Mandi Dashboard: View live rates for various crops like Wheat, Mustard, and Potatoes.
 
-## Development server
+Dynamic Product Management: Add new mandi rates on the fly using a reactive form with Two-way Data Binding.
 
-To start a local development server, run:
+Master-Detail View: Deep dive into specific product information using Angular's Dynamic Routing.
 
-```bash
-ng serve
-```
+Favorite System: Save and highlight important crops for quick monitoring using a Signal-based favorite logic.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+State Management with Signals: High-performance UI updates using the latest Angular Signals and Computed properties.
 
-## Code scaffolding
+Persistence: Data remains safe even after page refresh using LocalStorage with SSR (Server-Side Rendering) compatibility.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+🛠️ Tech Stack
+Frontend: Angular 21 (Standalone Components)
 
-```bash
-ng generate component component-name
-```
+Reactive State: Angular Signals
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Styling: Bootstrap 5 & Bootstrap Icons
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Tools: TypeScript, HTML5, CSS3

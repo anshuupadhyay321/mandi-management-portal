@@ -1,0 +1,13 @@
+.dashboard-container {
+    padding: 2rem 0;
+    background-color: #f8f9fa;
+    /* Light grey background */
+    min-height: 100vh;
+}
+
+.mandi-title {
+    border-left: 5px solid #198754;
+    /* Green accent */
+    padding-left: 15px;
+    font-weight: bold;
+}
